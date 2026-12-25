@@ -53,4 +53,9 @@ client.on('messageCreate', async (message) => {
     }
 }); 
 
-client.login('MTU4NTY4NDkyODg4MjgwMjc2MA.GbhpqN.Cn5GflpsNw6ewPeImNtO7Lt-wJ_YAmSrIkzT7A');   
+if (!process.env.DISCORD_TOKEN) {
+    console.error('Missing DISCORD_TOKEN environment variable');
+    process.exit(1);
+}
+
+client.login(process.env.DISCORD_TOKEN);
