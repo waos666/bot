@@ -1,0 +1,13 @@
+{
+  "name": "discord-translator-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that translates Japanese to English",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "google-translate-api-x": "^10.7.3"
+  }
+}
